@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SwarmArena — real-time multiplayer</title>
+  <meta name="description" content="Real-time multiplayer arena game — Rust/axum WebSocket server, canvas client, no framework.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div class="hud" id="hud" hidden>
+    <div class="hud-top">
+      <span id="player-count">0</span> игроков в игре
+    </div>
+    <div class="leaderboard" id="leaderboard">
+      <h3>Лидеры</h3>
+      <ol id="leaderboard-list"></ol>
+    </div>
+  </div>
+
+  <div class="overlay" id="join-overlay">
+    <div class="panel">
+      <h1>SwarmArena</h1>
+      <p class="tagline">Ешь точки, расти, поглощай тех, кто мельче. Управление — мышью.</p>
+      <input id="name-input" type="text" placeholder="Ваше имя" maxlength="16" autocomplete="off">
+      <button id="play-button">Играть</button>
+      <p class="conn-status" id="conn-status">Подключение к серверу…</p>
+    </div>
+  </div>
+
+  <div class="overlay" id="death-overlay" hidden>
+    <div class="panel">
+      <h1>Вас съели</h1>
+      <p id="death-message"></p>
+      <button id="respawn-button">Играть снова</button>
+    </div>
+  </div>
+
+  <script src="js/protocol.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

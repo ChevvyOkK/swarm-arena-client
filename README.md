@@ -1,5 +1,9 @@
 # SwarmArena — client
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+**Demo:** https://swarm-arena-client-am3r0wwh7-chevvy-okda.vercel.app
+
 Canvas 2D + vanilla JS client for [SwarmArena](https://github.com/ChevvyOkK/swarm-arena-server),
 a real-time multiplayer arena game. No framework, no build step, no
 dependencies — same "zero-npm" approach as
